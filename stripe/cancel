@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KredytAI — Płatność anulowana</title>
+  <script>
+    window.location.replace("https://jakatora.github.io/kredyt-ai/stripe/cancel" + (window.location.search || ""));
+  </script>
+</head>
+<body>
+  <p style="font-family:sans-serif;text-align:center;padding:40px">Płatność anulowana. Przekierowywanie... <a href="https://jakatora.github.io/kredyt-ai/analyze">Kliknij jeśli nic się nie dzieje</a></p>
+</body>
+</html>
